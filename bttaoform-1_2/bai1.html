@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sở thích của bạn</title>
+    <style>
+      body {
+        font-family: Tahoma, sans-serif;
+        background: #fff;
+        margin: 20px;
+      }
+      .form-box {
+        border: 1px solid #000;
+        width: 500px;
+        background: #ccffff;
+        margin: auto;
+      }
+      .form-title {
+        background: #ff6633;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        padding: 8px;
+      }
+      .form-content {
+        padding: 15px;
+      }
+      label {
+        display: inline-block;
+        width: 80px;
+      }
+      .btn-group {
+        text-align: center;
+        margin-top: 15px;
+      }
+      input[type="submit"],
+      input[type="reset"] {
+        width: 100px;
+        margin: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <form class="form-box">
+      <div class="form-title">SỞ THÍCH CỦA BẠN</div>
+      <div class="form-content">
+        <p>
+          <label>Họ và tên</label>
+          <input type="text" name="hoten" size="30" />
+        </p>
+        <p>
+          <label>Email</label>
+          <input type="email" name="email" size="25" />
+        </p>
+        <p>
+          <label>Sở thích</label>
+          <input type="checkbox" name="st" value="thethao" /> Thể thao
+          <input type="checkbox" name="st" value="amnhac" /> Âm nhạc
+          <input type="checkbox" name="st" value="docsach" /> Đọc sách
+        </p>
+        <p style="margin-left: 80px">
+          <input type="checkbox" name="st" value="luotweb" /> Lướt web
+          <input type="checkbox" name="st" value="choigame" /> Chơi game
+          <input type="checkbox" name="st" value="dienanh" /> Điện ảnh
+        </p>
+        <p style="margin-left: 80px">
+          <input type="checkbox" name="st" value="dulich" /> Du lịch
+        </p>
+        <div class="btn-group">
+          <input type="submit" value="Gửi thông tin" />
+          <input type="reset" value="Nhập lại" />
+        </div>
+      </div>
+    </form>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đăng ký học viên</title>
+    <style>
+      body {
+        font-family: Tahoma, sans-serif;
+        background: #fff;
+        margin: 20px;
+      }
+      .form-box {
+        border: 1px solid #000;
+        width: 500px;
+        background: #ffff99; /* vàng nhạt */
+        margin: auto;
+      }
+      .form-title {
+        background: #ccffcc; /* xanh nhạt */
+        color: blue;
+        font-weight: bold;
+        text-transform: uppercase;
+        padding: 8px;
+        font-size: 18px;
+      }
+      .form-content {
+        padding: 15px;
+      }
+      label {
+        display: inline-block;
+        width: 90px;
+        color: blue;
+        vertical-align: top;
+        margin-bottom: 6px;
+      }
+      input[type="text"],
+      input[type="date"],
+      input[type="email"],
+      input[type="tel"],
+      select {
+        width: 250px;
+        padding: 3px;
+      }
+      textarea {
+        width: 250px;
+        height: 60px;
+      }
+      .btn-group {
+        text-align: center;
+        margin-top: 10px;
+      }
+      input[type="submit"],
+      input[type="reset"] {
+        width: 90px;
+        margin: 5px;
+        background: #f2f2f2;
+        border: 1px solid #000;
+        padding: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <form class="form-box">
+      <div class="form-title">ĐĂNG KÝ HỌC VIÊN</div>
+      <div class="form-content">
+        <p>
+          <label>Họ và tên</label>
+          <input type="text" name="hoten" />
+        </p>
+        <p>
+          <label>Ngày sinh</label>
+          <input type="date" name="ngaysinh" />
+        </p>
+        <p>
+          <label>Giới tính</label>
+          <input type="radio" name="gioitinh" value="nam" /> Nam
+          <input type="radio" name="gioitinh" value="nu" /> Nữ
+        </p>
+        <p>
+          <label>Địa chỉ</label>
+          <textarea name="diachi"></textarea>
+        </p>
+        <p>
+          <label>Lớp</label>
+          <select name="lop">
+            <option>— Chọn lớp —</option>
+            <option>Lớp 1</option>
+            <option>Lớp 2</option>
+            <option>Lớp 3</option>
+          </select>
+        </p>
+        <p>
+          <label>Email</label>
+          <input type="email" name="email" />
+        </p>
+        <p>
+          <label>Điện thoại</label>
+          <input type="tel" name="dienthoai" />
+        </p>
+        <div class="btn-group">
+          <input type="submit" value="Đăng ký" />
+          <input type="reset" value="Nhập lại" />
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
